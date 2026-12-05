@@ -1,0 +1,24 @@
+CÓDIGO-FONTE — SAMRA ACADEMY
+
+Inclui as duas páginas atuais: / (pacote de cursos) e /academia.
+Inclui todos os componentes, estilos, configurações e mídias existentes no projeto.
+As fotos, logos e os quatro vídeos foram baixados e estão em public/media.
+Os arquivos src/assets/*.asset.json foram ajustados nesta cópia para usar /media/,
+sem depender do serviço interno de imagens da Lovable.
+O site original não foi alterado.
+
+COMO EXECUTAR
+1. Instale Bun: https://bun.sh
+2. Abra um terminal nesta pasta.
+3. Execute: bun install
+4. Execute: bun run dev
+5. Abra o endereço que aparecer no terminal.
+Para gerar a versão de produção: bun run build
+O projeto usa React, TypeScript, TanStack Start e Tailwind CSS.
+A configuração atual tem Cloudflare como destino padrão de publicação.
+Para outra hospedagem, um desenvolvedor deve ajustar o destino de publicação.
+
+Os links de pagamento continuam direcionando aos serviços originais.
+As fontes Google e a consulta de país usada em /academia requerem internet.
+Não inclui node_modules, versões compiladas, cache, histórico Git ou credenciais.
+As dependências são reinstaladas com bun install.

@@ -1,0 +1,296 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.25rem;
+  --background: oklch(0.14 0.005 60);
+  --foreground: oklch(0.97 0.008 85);
+  --card: oklch(0.19 0.008 65);
+  --card-foreground: oklch(0.97 0.008 85);
+  --popover: oklch(0.19 0.008 65);
+  --popover-foreground: oklch(0.97 0.008 85);
+  --primary: oklch(0.82 0.11 85);
+  --primary-foreground: oklch(0.14 0.005 60);
+  --secondary: oklch(0.25 0.012 70);
+  --secondary-foreground: oklch(0.97 0.008 85);
+  --muted: oklch(0.24 0.008 70);
+  --muted-foreground: oklch(0.72 0.015 80);
+  --accent: oklch(0.27 0.02 75);
+  --accent-foreground: oklch(0.9 0.09 88);
+  --destructive: oklch(0.6 0.2 25);
+  --destructive-foreground: oklch(0.97 0.008 85);
+  --border: oklch(0.82 0.11 85 / 18%);
+  --input: oklch(0.82 0.11 85 / 22%);
+  --ring: oklch(0.82 0.11 85);
+  --chart-1: oklch(0.82 0.11 85);
+  --chart-2: oklch(0.72 0.13 60);
+  --chart-3: oklch(0.9 0.06 90);
+  --chart-4: oklch(0.6 0.14 45);
+  --chart-5: oklch(0.45 0.1 40);
+  --sidebar: oklch(0.16 0.006 60);
+  --sidebar-foreground: oklch(0.97 0.008 85);
+  --sidebar-primary: oklch(0.82 0.11 85);
+  --sidebar-primary-foreground: oklch(0.14 0.005 60);
+  --sidebar-accent: oklch(0.25 0.012 70);
+  --sidebar-accent-foreground: oklch(0.97 0.008 85);
+  --sidebar-border: oklch(0.82 0.11 85 / 18%);
+  --sidebar-ring: oklch(0.82 0.11 85);
+
+  /* Brand tokens */
+  --gold: oklch(0.82 0.11 85);
+  --gold-light: oklch(0.94 0.05 92);
+  --gold-deep: oklch(0.62 0.12 66);
+  --success: oklch(0.75 0.16 150);
+  --gradient-gold: linear-gradient(
+    100deg,
+    oklch(0.98 0.03 95) 0%,
+    oklch(0.88 0.09 90) 28%,
+    oklch(0.72 0.13 72) 62%,
+    oklch(0.93 0.06 92) 100%
+  );
+  --gradient-onyx: linear-gradient(180deg, oklch(0.17 0.007 62) 0%, oklch(0.11 0.004 60) 100%);
+  --shadow-gold: 0 20px 60px -25px oklch(0.82 0.11 85 / 45%);
+  /* Secciones claras (contraste con el onyx) */
+  --paper: oklch(0.975 0.006 85);
+  --paper-foreground: oklch(0.18 0.008 60);
+  --paper-muted: oklch(0.45 0.012 70);
+  --paper-border: oklch(0.62 0.12 66 / 28%);
+  --glow-gold: 0 0 80px -10px oklch(0.82 0.11 85 / 35%);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-deep: var(--gold-deep);
+  --color-success: var(--success);
+  --color-paper: var(--paper);
+  --color-paper-foreground: var(--paper-foreground);
+  --color-paper-muted: var(--paper-muted);
+  --color-paper-border: var(--paper-border);
+  --font-display: "Cinzel", serif;
+  --font-condensed: "Barlow Condensed", sans-serif;
+  --font-sans: "Barlow", sans-serif;
+}
+
+@utility text-gold-gradient {
+  background-image: var(--gradient-gold);
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility bg-gold-gradient {
+  background-image: var(--gradient-gold);
+}
+
+@utility hairline-gold {
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    oklch(0.82 0.11 85 / 60%) 50%,
+    transparent
+  );
+}
+
+/* Texturas puramente CSS (zero requisições, custo de render mínimo) */
+@utility texture-grid {
+  background-image:
+    linear-gradient(to right, oklch(0.82 0.11 85 / 7%) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(0.82 0.11 85 / 7%) 1px, transparent 1px);
+  background-size: 68px 68px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black, transparent 75%);
+}
+
+@utility texture-dots {
+  background-image: radial-gradient(oklch(0.82 0.11 85 / 16%) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 40%, black, transparent 78%);
+}
+
+/* Fundo vivo: auroras douradas + vinheta */
+@utility bg-aurora {
+  background-color: oklch(0.12 0.005 60);
+  background-image:
+    radial-gradient(ellipse 70% 55% at 12% -5%, oklch(0.82 0.11 85 / 22%), transparent 65%),
+    radial-gradient(ellipse 60% 50% at 92% 8%, oklch(0.62 0.12 66 / 20%), transparent 62%),
+    radial-gradient(ellipse 90% 60% at 50% 108%, oklch(0.72 0.13 72 / 16%), transparent 70%),
+    var(--gradient-onyx);
+}
+
+@utility bg-aurora-soft {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse 55% 45% at 85% 0%, oklch(0.82 0.11 85 / 12%), transparent 68%),
+    radial-gradient(ellipse 55% 45% at 0% 100%, oklch(0.62 0.12 66 / 12%), transparent 68%);
+}
+
+@utility bg-paper-glow {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse 60% 45% at 50% 0%, oklch(0.82 0.11 85 / 18%), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 100% 100%, oklch(0.62 0.12 66 / 12%), transparent 70%);
+}
+
+@utility noise-overlay {
+  background-image: radial-gradient(oklch(1 0 0 / 5%) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+  opacity: 0.5;
+}
+
+@utility card-lux {
+  border: 1px solid oklch(0.82 0.11 85 / 16%);
+  background:
+    linear-gradient(160deg, oklch(0.82 0.11 85 / 7%), transparent 45%),
+    var(--card);
+  box-shadow: 0 24px 60px -40px oklch(0 0 0 / 90%);
+  transition:
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+@utility card-lux-hover {
+  &:hover {
+    border-color: oklch(0.82 0.11 85 / 55%);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-gold);
+  }
+}
+
+@utility marquee-track {
+  animation: marquee 38s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@utility divider-fade-top {
+  background: linear-gradient(to bottom, oklch(0.14 0.005 60), transparent);
+}
+
+/* Halo dourado pulsante para destacar a oferta */
+@utility pulse-halo {
+  background: radial-gradient(
+    ellipse at center,
+    oklch(0.92 0.08 90 / 55%) 0%,
+    oklch(0.72 0.13 72 / 35%) 45%,
+    transparent 72%
+  );
+  filter: blur(34px);
+  animation: halo-pulse 3.6s ease-in-out infinite;
+}
+
+@keyframes halo-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.05);
+  }
+}
+
+@utility section-deferred {
+  content-visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-halo {
+    animation: none;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}
+
+
+
+
+
+
+
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
