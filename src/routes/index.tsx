@@ -28,17 +28,17 @@ const CHECKOUT = "https://link.thesamraacademy.com/academia-samra-pg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Paquete 5 Cursos | Academia Samra por $397" },
+      { title: "Paquete 5 Cursos | Academia Samra por $897" },
       {
         name: "description",
         content:
-          "5 cursos avanzados de Gabriel Samra, el Rey del Balayage: +85 clases prácticas, certificado y 1 año de acceso. De $485 por solo $397.",
+          "5 cursos avanzados de Gabriel Samra, el Rey del Balayage: +85 clases prácticas, certificado y 1 año de acceso. De $485 por solo $897.",
       },
-      { property: "og:title", content: "Paquete 5 Cursos | Academia Samra por $397" },
+      { property: "og:title", content: "Paquete 5 Cursos | Academia Samra por $897" },
       {
         property: "og:description",
         content:
-          "+85 clases prácticas con modelos reales, certificado de conclusión y 1 año de acceso. De $485 por solo $397.",
+          "+85 clases prácticas con modelos reales, certificado de conclusión y 1 año de acceso. De $485 por solo $897.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -322,7 +322,7 @@ function PriceCard({ tone = "dark" }: { tone?: "dark" | "paper" }) {
               dark ? "text-gold-gradient" : "text-gold-deep"
             }`}
           >
-            $397
+            $897
           </span>
         </div>
         <ul className="mt-8 space-y-3">
@@ -385,7 +385,7 @@ function PaquetePage() {
                 className="group relative inline-flex w-full items-center justify-center overflow-hidden whitespace-nowrap rounded-sm bg-gold-gradient px-6 py-3.5 font-condensed text-sm font-bold uppercase tracking-[0.1em] text-primary-foreground transition-transform hover:scale-[1.02] sm:w-auto"
                 style={{ boxShadow: "var(--shadow-gold)" }}
               >
-                Quiero el paquete por $397
+                Quiero el paquete por $897
               </a>
               <a
                 href="#cursos"
@@ -495,7 +495,7 @@ function PaquetePage() {
                     <span className="font-condensed text-xs uppercase tracking-[0.2em] text-muted-foreground">
                       {curso.clases}
                     </span>
-                    <span className="font-display text-xl font-bold text-gold-light">$127</span>
+                    <span className="font-display text-xl font-bold text-gold-light">$297</span>
                   </div>
                   <a
                     href={curso.checkout}
@@ -525,7 +525,7 @@ function PaquetePage() {
                     $485
                   </span>
                   <span className="font-display text-5xl font-bold leading-none text-gold-gradient">
-                    $397
+                    $897
                   </span>
                 </div>
                 <p className="text-sm text-muted-foreground">
@@ -558,7 +558,7 @@ function PaquetePage() {
           <div className="mt-10 grid items-center gap-14 lg:grid-cols-2">
             <div>
               <Title className="text-[1.75rem] text-foreground sm:text-[2.2rem] lg:text-[2.75rem]">
-                Los 5 cursos juntos por solo <span className="text-gold-gradient">$397</span>
+                Los 5 cursos juntos por solo <span className="text-gold-gradient">$897</span>
               </Title>
               <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
                 ¿Estás lista para dominar las técnicas avanzadas como Estilista? El paquete de
