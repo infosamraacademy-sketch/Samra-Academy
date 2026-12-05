@@ -23,7 +23,7 @@ import testimonio3Poster from "@/assets/testimonio-3-poster.webp.asset.json";
 import testimonio4 from "@/assets/testimonio-4.mp4.asset.json";
 import testimonio4Poster from "@/assets/testimonio-4-poster.webp.asset.json";
 
-const CHECKOUT = "https://link.thesamraacademy.com/academia-samra-pg";
+const CHECKOUT = "https://pay.hotmart.com/K102331938V?off=4v4b87kj";
 
 export const Route = createFileRoute("/")({
   head: () => ({
